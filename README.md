@@ -25,19 +25,9 @@
 
 ## 🏠 How a karaoke room works
 
-```mermaid
-flowchart LR
-    subgraph wifi["Same Wi-Fi"]
-        host["🎤 <b>JCV Karaoke Pro</b><br/>Host phone, tablet or TV box<br/><i>songs · sound · mic score</i>"]
-        tv["📺 <b>JCV Karaoke Viewer</b><br/>Android TV box or stick<br/><i>lyrics · background · sound</i>"]
-        guest["📱 Guest phones<br/><i>browser, nothing to install</i>"]
-        ctrl["🎮 Remote / Karaoke Pad<br/><i>Room API, ESP32</i>"]
-    end
-    host -- "Stage: lyrics, sound, background" --> tv
-    guest -- "reserve songs" --> host
-    ctrl -- "keys, playback" --> host
-    host -. "first start: song library" .-> cloud[("☁️ Karaoke Cloud")]
-```
+<p align="center">
+  <img src="screenshots/how-a-karaoke-room-works.jpg" alt="How a karaoke room works: the Host (JCV Karaoke Pro on a phone, tablet or TV box), the TV Viewer and guest phones on the same Wi-Fi, with a Karaoke Pad / remote and the optional Karaoke Cloud" width="900"/>
+</p>
 
 - The **Host** plays the songs. Everything else connects to it.
 - The **TV** only shows the Host's Stage, so an old, cheap TV stick is enough.
