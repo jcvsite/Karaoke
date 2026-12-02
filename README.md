@@ -60,14 +60,9 @@ Each app comes in three builds. Pick the one for your device:
 
 Not sure? Phone → `arm64-v8a`. TV box or stick → `armeabi-v7a`.
 
-```mermaid
-flowchart TD
-    start{"What are you installing on?"}
-    start -->|"Phone or tablet"| p["<b>JCV Karaoke Pro</b><br/>jcv-karaoke-…-arm64-v8a.apk"]
-    start -->|"TV showing a Host phone's Stage"| v["<b>JCV Karaoke Viewer</b><br/>jcv-karaoke-viewer-…-armeabi-v7a.apk"]
-    start -->|"TV box running everything<br/>(2 GB RAM or more)"| h["<b>JCV Karaoke Pro</b><br/>jcv-karaoke-…-arm64-v8a.apk<br/>(armeabi-v7a if it won't install)"]
-    start -->|"Samsung / LG TV"| n["Not yet: plug in an<br/>Android TV stick, then the Viewer"]
-```
+<p align="center">
+  <img src="screenshots/which-file-do-i-download.jpg" alt="Which file do I download: phone or tablet, JCV Karaoke Pro arm64-v8a; TV showing a Host phone's Stage, JCV Karaoke Viewer armeabi-v7a; TV box running everything (2 GB RAM or more), JCV Karaoke Pro arm64-v8a (armeabi-v7a if it won't install); Samsung / LG TV, not yet: plug in an Android TV stick, then the Viewer" width="900"/>
+</p>
 
 ---
 
