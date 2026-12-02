@@ -159,7 +159,7 @@ A low-cost Android TV stick (1 GB RAM is enough for the Viewer) turns any HDMI T
 | RAM | 2 GB or more recommended on TV boxes | 1 GB is enough |
 | Storage | 1 GB+ for the song library | ~20 MB |
 | Network | Wi-Fi for the first download and for TVs / guests | Same Wi-Fi as the Host |
-| App size | ~55 MB | ~18 MB |
+| App size | ~45–48 MB | ~18–20 MB |
 
 ---
 
@@ -169,7 +169,7 @@ A low-cost Android TV stick (1 GB RAM is enough for the Viewer) turns any HDMI T
 - **📜 Stage lyrics:** left-to-right wipe in 12 colours (solid gold by default, or a gradient), an outline that turns white as the words fill, lyric flow effects (spark, shooting light, laser, fire), count-in and interlude cards
 - **🎵 Sound:** melody guide, 10-band equalizer, reverb / echo, SoundFonts (.sf2 / .sf3) for MIDI songs, mic score
 - **📡 Room:** guests reserve from their phone browser; a remote phone or tablet can run the Host
-- **📺 TV Viewer:** mirrors the Stage, the room's sound and background; follows the Host's lyric size or uses its own; smooth on slow boxes; updates itself
+- **📺 TV Viewer:** mirrors the Stage, the room's sound and background; follows the Host's lyric size or uses its own; smooth on slow boxes, even over a moving background video; updates itself
 - **🌏 Languages:** English, Filipino, Cebuano, Ilokano, Hiligaynon
 - **🎨 Themes & effects:** themes, visualizers, title card, background photos and videos
 
@@ -204,7 +204,7 @@ Every Host has an open API on the room's Wi-Fi: join the room, search songs, res
 - **"App not installed"**: you picked the wrong build for the device. Try `armeabi-v7a`, which works almost everywhere. If an older version is installed from another source, uninstall it first.
 - **The TV doesn't find the Host**: both must be on the same Wi-Fi (not a guest network), and **Let phones and TVs join** must be on. You can also type the Host's address and room code on the TV.
 - **No sound on the TV**: the room's sound plays from the Host by default. Turn on **Sound on this TV** in the Viewer if the speakers are on the TV.
-- **Choppy lyrics on an old TV box**: set the Viewer's effects to **Light** (the Auto setting does this on slow boxes by itself).
+- **Choppy lyrics on an old TV box**: set the Viewer's effects to **Light** (the Auto setting does this on slow boxes by itself). Light also leaves the visualizer off, which helps the most. Still choppy? In the Viewer's **Effect details**, turn off **Beat pulse** and **Background motion**. Running JCV Karaoke Pro itself on a TV box: **Settings › Stage › Visualizer › On this screen** (Auto) leaves it off there, and the TVs still get it.
 
 Please report problems in **[Issues](https://github.com/jcvsite/Karaoke/issues)** with your device model, Android version and what you did.
 
